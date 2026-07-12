@@ -1,5 +1,9 @@
 # Prognostic significance of EEG patterns in post-cardiac-arrest coma (1,000 patients)
 
+> **Code repository.** This repo holds the analysis code; the de-identified **data** live in the bdsp.io **credentialed release** (data → AWS, code → GitHub):
+> [bdsp.io/content/yzzwxkgymmwioq3pet9l/1.0.0](https://bdsp.io/content/yzzwxkgymmwioq3pet9l/1.0.0/) · DOI [10.60508/3f4n-dz72](https://doi.org/10.60508/3f4n-dz72) · `s3://bdsp-opendata-credentialed/hie-eeg-prognostics-1000/`
+
+
 De-identified data and analysis code for:
 
 > Dey RK, Yaramis A, Turley N, … Amorim E, **Westover MB**. *Prognostic Significance of EEG
